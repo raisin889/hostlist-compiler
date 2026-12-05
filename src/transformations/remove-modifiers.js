@@ -76,7 +76,7 @@ function removeModifiers(rules, context = {}) {
         let modified = false;
         // modified = ruleUtils.removeModifier(props, 'third-party') || modified;
         // modified = ruleUtils.removeModifier(props, '3p') || modified;
-
+      
         // eslint-disable-next-line no-restricted-syntax
         for (const name of DOCUMENT_MODIFIERS) {
             modified = ruleUtils.removeModifier(props, name) || modified;
