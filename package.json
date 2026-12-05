@@ -23,7 +23,7 @@
     "pnpm": ">=10.33.4 <11"
   },
   "devDependencies": {
-    "@babel/core": "7.26.9",
+    "@babel/core": "7.29.6",
     "@babel/eslint-parser": "7.19.1",
     "eslint": "8.34.0",
     "eslint-config-airbnb-base": "15.0.0",
