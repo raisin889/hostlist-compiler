@@ -10,7 +10,8 @@ const ruleUtils = require('../rule');
  * to the whole domain. Remove them only when the rule already applies to the
  * document because of one of these modifiers.
  */
-const DOCUMENT_MODIFIERS = ['all', 'document', 'doc'];
+// const DOCUMENT_MODIFIERS = ['all', 'document', 'doc'];
+const DOCUMENT_MODIFIERS = ['all', 'document', 'doc', 'important'];
 
 /**
  * This transformation removes the following modifiers from the adblock-style rules:
@@ -74,8 +75,8 @@ function removeModifiers(rules, context = {}) {
             && !isBadfilterTarget;
 
         let modified = false;
-        modified = ruleUtils.removeModifier(props, 'third-party') || modified;
-        modified = ruleUtils.removeModifier(props, '3p') || modified;
+        // modified = ruleUtils.removeModifier(props, 'third-party') || modified;
+        // modified = ruleUtils.removeModifier(props, '3p') || modified;
 
         // eslint-disable-next-line no-restricted-syntax
         for (const name of DOCUMENT_MODIFIERS) {
@@ -83,12 +84,12 @@ function removeModifiers(rules, context = {}) {
         }
 
         if (canDropSubdocumentModifiers) {
-            modified = ruleUtils.removeModifier(props, 'frame') || modified;
-            modified = ruleUtils.removeModifier(props, 'subdocument') || modified;
+            // modified = ruleUtils.removeModifier(props, 'frame') || modified;
+            // modified = ruleUtils.removeModifier(props, 'subdocument') || modified;
         }
 
-        modified = ruleUtils.removeModifier(props, 'popup') || modified;
-        modified = ruleUtils.removeModifier(props, 'network') || modified;
+        // modified = ruleUtils.removeModifier(props, 'popup') || modified;
+        // modified = ruleUtils.removeModifier(props, 'network') || modified;
         filtered.push(ruleUtils.adblockRuleToString(props));
 
         if (modified) {
