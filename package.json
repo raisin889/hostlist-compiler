@@ -1,9 +1,10 @@
 {
-  "name": "@adguard/hostlist-compiler",
+  "name": "hostlist-compiler",
+  "version": "3.0.0",
   "description": "A simple tool that compiles hosts blocklists from multiple sources",
   "main": "src/index.js",
   "types": "src/index.d.ts",
-  "repository": "https://github.com/AdguardTeam/HostlistCompiler",
+  "repository": "https://github.com/raisin889/hostlist-compiler",
   "author": "AdGuard",
   "license": "GPL-3.0",
   "bin": {
@@ -22,7 +23,7 @@
     "pnpm": ">=10.33.4 <11"
   },
   "devDependencies": {
-    "@babel/core": "7.26.9",
+    "@babel/core": "7.29.6",
     "@babel/eslint-parser": "7.19.1",
     "eslint": "8.34.0",
     "eslint-config-airbnb-base": "15.0.0",
